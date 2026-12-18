@@ -67,7 +67,7 @@
           "name": "What is the latest AI model pricing in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As of October 2026, flagship pricing per million tokens (input/output) is: OpenAI GPT-6 Astra $10/$50 and GPT-6.1 Sol $2/$10; Anthropic Claude Opus 5.5 $4/$20 and Claude Sonnet 5.5 $2/$10; Google Gemini 3.1 Pro $1.25/$10 and Gemini 3 Flash $0.50/$3; and AWS Amazon Nova Pro $0.80/$3.20. Use the calculator to compare 60+ models side by side. Prices are sourced from official provider documentation and should be verified before production use."
+            "text": "As of October 2026, flagship pricing per million tokens (input/output) is: OpenAI GPT-6.3 Astra $8/$40 and GPT-6.2 Sol $2/$10; Anthropic Claude Opus 5.5 $4/$20 and Claude Sonnet 5.5 $2/$10; Google Gemini 3.1 Pro $1.25/$10 and Gemini 3 Flash $0.50/$3; and AWS Amazon Nova Pro $0.80/$3.20. Use the calculator to compare 60+ models side by side. Prices are sourced from official provider documentation and should be verified before production use."
           }
         },
         {
@@ -83,7 +83,7 @@
           "name": "How do GPT-6, Claude Opus 5.5 and Gemini 3 Pro compare on price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Among 2026 frontier models, Google Gemini 3.1 Pro ($1.25/$10 per million tokens) and Anthropic Claude Sonnet 5.5 ($2/$10) are the most cost-efficient, OpenAI GPT-6.1 Sol sits at $2/$10, Claude Opus 5.5 at $4/$20, and OpenAI GPT-6 Astra is the premium option at $10/$50. Use the comparison tool to see exact costs for your workload."
+            "text": "Among 2026 frontier models, Google Gemini 3.1 Pro ($1.25/$10 per million tokens) and Anthropic Claude Sonnet 5.5 ($2/$10) are the most cost-efficient, OpenAI GPT-6.2 Sol sits at $2/$10, Claude Opus 5.5 at $4/$20, and OpenAI GPT-6.3 Astra is the premium option at $10/$50. Use the comparison tool to see exact costs for your workload."
           }
         }
       ]
@@ -429,12 +429,12 @@ This tool helps developers, businesses, and researchers make informed decisions 
 
                 <div class="faq-item" onclick="this.classList.toggle('open')">
                     <div class="faq-q">Which AI model is cheapest for my use case? <span class="faq-icon">+</span></div>
-                    <div class="faq-a"><p>It depends on your needs. For simple tasks (classification, extraction): Claude Haiku 5.5 ($0.0001/1K) or GPT-6 Luna ($0.0001/1K) are extremely cheap. For complex reasoning: GPT-6 Astra or Claude Opus 5.5 offer top quality but cost more. For code: Codestral 2 or GPT-5.3 Codex are cost-effective. For high-volume production: Amazon Nova Micro ($0.000035/1K) is the cheapest option available. Use the provider filter tabs above to compare within your budget.</p></div>
+                    <div class="faq-a"><p>It depends on your needs. For simple tasks (classification, extraction): Claude Haiku 5.5 ($0.0001/1K) or GPT-6 Luna ($0.0001/1K) are extremely cheap. For complex reasoning: GPT-6.3 Astra or Claude Opus 5.5 offer top quality but cost more. For code: Codestral 2 or GPT-5.3 Codex are cost-effective. For high-volume production: Amazon Nova Micro ($0.000035/1K) is the cheapest option available. Use the provider filter tabs above to compare within your budget.</p></div>
                 </div>
 
                 <div class="faq-item" onclick="this.classList.toggle('open')">
                     <div class="faq-q">What's the difference between GPT-6, Claude Opus 5.5, and Gemini 3.1 Pro? <span class="faq-icon">+</span></div>
-                    <div class="faq-a"><p>GPT-6.1 Sol (OpenAI) — 400K context, strong general reasoning and instruction following, $0.002/$0.01 per 1K tokens (GPT-6 Astra is the premium tier at $0.01/$0.05). Claude Opus 5.5 (Anthropic) — 1M context, excels at long-horizon agentic coding and analysis, $0.004/$0.02. Gemini 3.1 Pro (Google) — 1M context, best for multimodal tasks (text+image+video), most cost-efficient at $0.00125/$0.01. Choose based on context length, multimodal needs, and budget.</p></div>
+                    <div class="faq-a"><p>GPT-6.2 Sol (OpenAI) — 400K context, strong general reasoning and instruction following, $0.002/$0.01 per 1K tokens (GPT-6.3 Astra is the premium tier at $0.008/$0.04). Claude Opus 5.5 (Anthropic) — 1M context, excels at long-horizon agentic coding and analysis, $0.004/$0.02. Gemini 3.1 Pro (Google) — 1M context, best for multimodal tasks (text+image+video), most cost-efficient at $0.00125/$0.01. Choose based on context length, multimodal needs, and budget.</p></div>
                 </div>
 
                 <div class="faq-item" onclick="this.classList.toggle('open')">
@@ -454,7 +454,7 @@ This tool helps developers, businesses, and researchers make informed decisions 
 
                 <div class="faq-item" onclick="this.classList.toggle('open')">
                     <div class="faq-q">How can I reduce my AI API costs? <span class="faq-icon">+</span></div>
-                    <div class="faq-a"><p>Key strategies: (1) Use smaller models for simple tasks — Claude Haiku 5.5 or Nova Micro instead of GPT-6 Astra. (2) Prompt engineering — shorter, clearer prompts = fewer input tokens. (3) Set max_tokens to limit output length. (4) Use caching (Anthropic prompt caching saves ~90% on repeated prefixes). (5) Batch API calls for a 50% discount. (6) Fine-tune a smaller model for your specific task. (7) Use embeddings + RAG instead of stuffing everything in context.</p></div>
+                    <div class="faq-a"><p>Key strategies: (1) Use smaller models for simple tasks — Claude Haiku 5.5 or Nova Micro instead of GPT-6.3 Astra. (2) Prompt engineering — shorter, clearer prompts = fewer input tokens. (3) Set max_tokens to limit output length. (4) Use caching (Anthropic prompt caching saves ~90% on repeated prefixes). (5) Batch API calls for a 50% discount. (6) Fine-tune a smaller model for your specific task. (7) Use embeddings + RAG instead of stuffing everything in context.</p></div>
                 </div>
 
             </div>

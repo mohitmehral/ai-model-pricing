@@ -99,10 +99,11 @@ class ModelPricingApp {
             { name: "Text Embedding 3 Large (Azure)", provider: "Azure OpenAI", providerClass: "azure", contextLength: "8K", inputPrice: 0.00013, outputPrice: 0.00013, currency: "USD", per: "1K tokens", symbol: "TE3LA", docUrl: "https://azure.microsoft.com/en-us/pricing/details/azure-openai/" },
 
             // ===== OpenAI (12 models) =====
-            { name: "GPT-6 Astra", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.01, outputPrice: 0.05, currency: "USD", per: "1K tokens", symbol: "G6A", docUrl: "https://developers.openai.com/api/docs/pricing/" },
-            { name: "GPT-6.1 Sol", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.002, outputPrice: 0.01, currency: "USD", per: "1K tokens", featured: true, symbol: "G61S", docUrl: "https://developers.openai.com/api/docs/pricing/" },
+            { name: "GPT-6.3 Astra", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.008, outputPrice: 0.04, currency: "USD", per: "1K tokens", symbol: "G63A", docUrl: "https://developers.openai.com/api/docs/pricing/" },
+            { name: "GPT-6.2 Sol", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.002, outputPrice: 0.01, currency: "USD", per: "1K tokens", featured: true, symbol: "G62S", docUrl: "https://developers.openai.com/api/docs/pricing/" },
+            { name: "GPT-6.1 Terra", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.001, outputPrice: 0.005, currency: "USD", per: "1K tokens", symbol: "G61T", docUrl: "https://developers.openai.com/api/docs/pricing/" },
             { name: "GPT-6 Luna", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.0001, outputPrice: 0.0005, currency: "USD", per: "1K tokens", symbol: "G6L", docUrl: "https://developers.openai.com/api/docs/pricing/" },
-            { name: "GPT-5.6 Sol", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.004, outputPrice: 0.02, currency: "USD", per: "1K tokens", symbol: "G56S", docUrl: "https://developers.openai.com/api/docs/pricing/" },
+            { name: "GPT-5.6 Sol", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.005, outputPrice: 0.03, currency: "USD", per: "1K tokens", symbol: "G56S", docUrl: "https://developers.openai.com/api/docs/pricing/" },
             { name: "GPT-5.3 Codex", provider: "OpenAI", providerClass: "openai", contextLength: "400K", inputPrice: 0.00175, outputPrice: 0.014, currency: "USD", per: "1K tokens", symbol: "G53CX", docUrl: "https://developers.openai.com/api/docs/pricing/" },
             { name: "GPT-4.1", provider: "OpenAI", providerClass: "openai", contextLength: "1M", inputPrice: 0.002, outputPrice: 0.008, currency: "USD", per: "1K tokens", symbol: "G41", docUrl: "https://platform.openai.com/docs/models" },
             { name: "GPT-4.1 mini", provider: "OpenAI", providerClass: "openai", contextLength: "1M", inputPrice: 0.0004, outputPrice: 0.0016, currency: "USD", per: "1K tokens", symbol: "G41M", docUrl: "https://platform.openai.com/docs/models" },
@@ -116,11 +117,11 @@ class ModelPricingApp {
             { name: "Claude Opus 5.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.004, outputPrice: 0.02, currency: "USD", per: "1K tokens", featured: true, symbol: "CO55", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
             { name: "Claude Sonnet 5.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.002, outputPrice: 0.01, currency: "USD", per: "1K tokens", symbol: "CS55", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
             { name: "Claude Haiku 5.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "200K", inputPrice: 0.0001, outputPrice: 0.0005, currency: "USD", per: "1K tokens", symbol: "CH55", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
+            { name: "Claude Fable 5.2", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.008, outputPrice: 0.04, currency: "USD", per: "1K tokens", symbol: "CF52", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
             { name: "Claude Fable 5.1", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.01, outputPrice: 0.05, currency: "USD", per: "1K tokens", symbol: "CF51", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
             { name: "Claude Opus 4.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.005, outputPrice: 0.025, currency: "USD", per: "1K tokens", symbol: "CO45", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
-            { name: "Claude Sonnet 4.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.003, outputPrice: 0.015, currency: "USD", per: "1K tokens", symbol: "CS45", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
+            { name: "Claude Sonnet 4.6", provider: "Anthropic", providerClass: "anthropic", contextLength: "1M", inputPrice: 0.003, outputPrice: 0.015, currency: "USD", per: "1K tokens", symbol: "CS46", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
             { name: "Claude Haiku 4.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "200K", inputPrice: 0.001, outputPrice: 0.005, currency: "USD", per: "1K tokens", symbol: "CH45", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
-            { name: "Claude Haiku 3.5", provider: "Anthropic", providerClass: "anthropic", contextLength: "200K", inputPrice: 0.0008, outputPrice: 0.004, currency: "USD", per: "1K tokens", symbol: "CH35", docUrl: "https://platform.claude.com/docs/en/about-claude/pricing" },
 
             // ===== Mistral (8 models) =====
             { name: "Mistral Large 3", provider: "Mistral AI", providerClass: "mistral", contextLength: "256K", inputPrice: 0.002, outputPrice: 0.006, currency: "USD", per: "1K tokens", featured: true, symbol: "ML3", docUrl: "https://docs.mistral.ai/getting-started/models/" },
@@ -133,13 +134,14 @@ class ModelPricingApp {
             { name: "Mistral Nemo", provider: "Mistral AI", providerClass: "mistral", contextLength: "128K", inputPrice: 0.00015, outputPrice: 0.00015, currency: "USD", per: "1K tokens", symbol: "MN", docUrl: "https://docs.mistral.ai/getting-started/models/" },
 
             // ===== Google Cloud / Vertex AI (12 models) =====
-            { name: "Gemini 3.1 Pro", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.00125, outputPrice: 0.01, currency: "USD", per: "1K tokens", featured: true, symbol: "G31P", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
+            { name: "Gemini 4 Carbon", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.004, outputPrice: 0.02, currency: "USD", per: "1K tokens", featured: true, symbol: "G4C", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
+            { name: "Gemini 4 Neon", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.003, outputPrice: 0.015, currency: "USD", per: "1K tokens", symbol: "G4N", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
+            { name: "Gemini 3.1 Pro", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.00125, outputPrice: 0.01, currency: "USD", per: "1K tokens", symbol: "G31P", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
             { name: "Gemini 3 Pro", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.002, outputPrice: 0.012, currency: "USD", per: "1K tokens", symbol: "G3P", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
             { name: "Gemini 3.8 Flash", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.00075, outputPrice: 0.00375, currency: "USD", per: "1K tokens", symbol: "G38F", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
             { name: "Gemini 3 Flash", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.0005, outputPrice: 0.003, currency: "USD", per: "1K tokens", symbol: "G3F", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
             { name: "Gemini 3.1 Flash-Lite", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.00025, outputPrice: 0.0015, currency: "USD", per: "1K tokens", symbol: "G31FL", docUrl: "https://ai.google.dev/gemini-api/docs/pricing" },
             { name: "Claude Opus 4.5 (Vertex AI)", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.005, outputPrice: 0.025, currency: "USD", per: "1K tokens", symbol: "VCO45", docUrl: "https://cloud.google.com/vertex-ai/generative-ai/pricing" },
-            { name: "Claude Sonnet 4.5 (Vertex AI)", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.003, outputPrice: 0.015, currency: "USD", per: "1K tokens", symbol: "VCS45", docUrl: "https://cloud.google.com/vertex-ai/generative-ai/pricing" },
             { name: "Llama 4 Maverick (Vertex AI)", provider: "Google Cloud", providerClass: "gcp", contextLength: "1M", inputPrice: 0.00035, outputPrice: 0.00115, currency: "USD", per: "1K tokens", symbol: "VL4M", docUrl: "https://cloud.google.com/vertex-ai/generative-ai/pricing" },
             { name: "Cohere Command R+ (Vertex AI)", provider: "Google Cloud", providerClass: "gcp", contextLength: "128K", inputPrice: 0.0025, outputPrice: 0.01, currency: "USD", per: "1K tokens", symbol: "CCR+", docUrl: "https://cloud.google.com/vertex-ai/docs/generative-ai/model-reference/cohere" },
             { name: "Imagen 4 (Vertex AI)", provider: "Google Cloud", providerClass: "gcp", contextLength: "N/A", inputPrice: 0.04, outputPrice: 0.04, currency: "USD", per: "image", symbol: "IMG4", docUrl: "https://cloud.google.com/vertex-ai/generative-ai/pricing" },
@@ -596,12 +598,19 @@ class ModelPricingApp {
     }
 
     // Date the dataset was last verified against official provider pricing pages.
-    get reviewedDate() { return 'October 17, 2026'; }
+    get reviewedDate() { return 'October 18, 2026'; }
 
     // Price-change history (per 1M tokens for readability). Most recent first.
     // direction: "down" = cut, "up" = increase, "new" = launch, "retired" = removed.
     getChangelog() {
         return [
+            { date: "2026-10-18", provider: "Google Cloud", providerClass: "gcp", model: "Gemini 4 Carbon", direction: "new", note: "Google's most capable reasoning model, listed at $4 / $20 per MTok (Standard tier).", from: "—", to: "$4.00 / $20.00" },
+            { date: "2026-10-18", provider: "Google Cloud", providerClass: "gcp", model: "Gemini 4 Neon", direction: "new", note: "Frontier-level model with a 1M-token context window, listed at $3 / $15 per MTok.", from: "—", to: "$3.00 / $15.00" },
+            { date: "2026-10-18", provider: "OpenAI", providerClass: "openai", model: "GPT-6.3 Astra", direction: "down", note: "Flagship now listed at $8 / $40 per MTok, down from GPT-6 Astra at $10 / $50.", from: "$10.00 / $50.00", to: "$8.00 / $40.00" },
+            { date: "2026-10-18", provider: "OpenAI", providerClass: "openai", model: "GPT-6.1 Terra", direction: "new", note: "New mid-low tier listed at $1 / $5 per MTok.", from: "—", to: "$1.00 / $5.00" },
+            { date: "2026-10-18", provider: "OpenAI", providerClass: "openai", model: "GPT-5.6 Sol", direction: "up", note: "Official pricing page now lists GPT-5.6 Sol at $5 / $30 per MTok (previously $4 / $20).", from: "$4.00 / $20.00", to: "$5.00 / $30.00" },
+            { date: "2026-10-18", provider: "Anthropic", providerClass: "anthropic", model: "Claude Fable 5.2", direction: "down", note: "Fable 5.2 listed at $8 / $40 per MTok, below Fable 5.1 at $10 / $50.", from: "$10.00 / $50.00", to: "$8.00 / $40.00" },
+            { date: "2026-10-18", provider: "Anthropic", providerClass: "anthropic", model: "Claude Sonnet 4.5 / Haiku 3.5", direction: "retired", note: "Sonnet 4.5 retired on the Claude API (Bedrock only); Haiku 3.5 no longer listed.", from: "—", to: "Retired" },
             { date: "2026-10-07", provider: "Anthropic", providerClass: "anthropic", model: "Claude Haiku 5.5", direction: "new", note: "Fast, high-volume tier launched at $0.10 / $0.50 per MTok — about 90% cheaper than Haiku 4.5.", from: "—", to: "$0.10 / $0.50" },
             { date: "2026-09-28", provider: "Anthropic", providerClass: "anthropic", model: "Claude Sonnet 5.5", direction: "new", note: "Mid-tier launched at $2 / $10 per MTok, typically using far fewer tokens per task than Sonnet 4.5.", from: "—", to: "$2.00 / $10.00" },
             { date: "2026-09-23", provider: "OpenAI", providerClass: "openai", model: "GPT-6.1 Sol", direction: "down", note: "Mid-tier priced at $2 / $10 per MTok — half of GPT-5.6 Sol's $4 / $20.", from: "$4.00 / $20.00", to: "$2.00 / $10.00" },
@@ -696,7 +705,7 @@ class ModelPricingApp {
         selB.innerHTML = optsHtml;
 
         // Sensible defaults: two popular flagships.
-        const defA = this.models.find(m => m.symbol === 'G61S') || textModels[0];
+        const defA = this.models.find(m => m.symbol === 'G62S') || textModels[0];
         const defB = this.models.find(m => m.symbol === 'CO55') || textModels[1];
         if (defA) selA.value = defA.symbol;
         if (defB) selB.value = defB.symbol;
